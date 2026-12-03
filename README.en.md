@@ -245,16 +245,6 @@ pnpm test                              # or set STUDIO_TEST_PYTHON to another py
 
 **Message translation.** Messages in the business code are written in Chinese and translated by `app/src/lib/msgs.ts` just before they are shown. If you add a new Chinese message and do not register an English version, `msgs.test.ts` fails and points at the file and line.
 
-## More documents
-
-These are written in Chinese:
-
-- [DEPLOY.md](./app/DEPLOY.md): publishing as a website, reverse proxy, CORS.
-- [BACKLOG.md](./app/BACKLOG.md): to-do list and known issues.
-- [SECURITY-REVIEW.md](./app/SECURITY-REVIEW.md): security review notes.
-- [FUNCTIONAL-TEST-REPORT.md](./app/FUNCTIONAL-TEST-REPORT.md): functional test record.
-- [RELEASE-REVIEW.md](./app/RELEASE-REVIEW.md): build, dependency and delivery review.
-
 ## Third-party components
 
 `packages/` holds a visual Mermaid editing core (text is the source of truth, the diagram is a view). This copy was trimmed for personal use and does not carry third-party attribution.
