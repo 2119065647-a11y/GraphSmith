@@ -99,7 +99,7 @@ Besides flowcharts:
 You need [Node.js](https://nodejs.org) 20.19 or newer (22 recommended).
 
 ```bash
-git clone <this repository>
+git clone https://github.com/2119065647-a11y/GraphSmith.git
 cd graphsmith
 corepack enable            # lets pnpm install itself at the version pinned in package.json
 pnpm install
