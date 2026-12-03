@@ -239,14 +239,6 @@ pnpm test                              # 或设置 STUDIO_TEST_PYTHON 指向别�
 
 **提示文字的中英文翻译：** 业务代码里的提示是中文原文，在显示前经过 `src/lib/msgs.ts` 翻译。加了新的中文提示却没在 `msgs.ts` 登记英文，`msgs.test.ts` 会失败并指出文件和行号。
 
-## 相关文档
-
-- [DEPLOY.md](./app/DEPLOY.md)：部署成网站、反向代理、跨域。
-- [BACKLOG.md](./app/BACKLOG.md)：待办和已知问题。
-- [SECURITY-REVIEW.md](./app/SECURITY-REVIEW.md)：安全审查记录。
-- [FUNCTIONAL-TEST-REPORT.md](./app/FUNCTIONAL-TEST-REPORT.md)：功能测试记录。
-- [RELEASE-REVIEW.md](./app/RELEASE-REVIEW.md)：构建、依赖与交付审查。
-
 ## 第三方组件说明
 
 `packages/` 下是一套可视化 Mermaid 编辑内核（文本为真值、图形为视图）。本副本按个人自用场景精简过，不含第三方署名信息。
