@@ -99,7 +99,7 @@ flowchart LR
 需要 [Node.js](https://nodejs.org) 20.19 或更高（推荐 22）。
 
 ```bash
-git clone <本仓库地址>
+git clone https://github.com/2119065647-a11y/GraphSmith.git
 cd graphsmith
 corepack enable            # 让 pnpm 按 package.json 里指定的版本自动安装
 pnpm install
