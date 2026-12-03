@@ -1,0 +1,8 @@
+packages:
+  - app
+  - packages/*
+
+# 让 pnpm 允许安装脚本的包（esbuild 需要它的安装脚本下载平台二进制）
+allowBuilds:
+  core-js: false
+  esbuild: true

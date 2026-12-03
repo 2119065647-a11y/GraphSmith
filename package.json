@@ -1,0 +1,20 @@
+{
+  "name": "graphsmith",
+  "private": true,
+  "version": "0.1.0",
+  "description": "在浏览器里画业务流程，一键导出 LangGraph 代码骨架 / Draw business flows in the browser and export LangGraph code",
+  "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter graphsmith-app dev",
+    "build": "pnpm --filter graphsmith-app build",
+    "preview": "pnpm --filter graphsmith-app preview",
+    "test": "pnpm -r --workspace-concurrency=1 run test",
+    "typecheck": "pnpm -r run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

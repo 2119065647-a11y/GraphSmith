@@ -1,0 +1,51 @@
+{
+  "name": "@graphsmith/react",
+  "version": "1.1.5",
+  "description": "React bindings for GraphSmith: a drop-in visual Mermaid editor component and hooks.",
+  "type": "module",
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
+  "exports": {
+    ".": "./src/index.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsup src/index.tsx --format esm --dts --sourcemap --out-dir dist --external react"
+  },
+  "dependencies": {
+    "@graphsmith/core": "workspace:*",
+    "@graphsmith/dom": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "react": "^18.3.1",
+    "typescript": "^5.6.3"
+  },
+  "keywords": [
+    "mermaid",
+    "wysiwyg",
+    "diagram",
+    "editor",
+    "react",
+    "visual-editing"
+  ],
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    }
+  }
+}

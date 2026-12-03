@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      内容安全策略：流程图的节点文字允许 HTML（mermaid securityLevel=loose），别人给的备份或文档里
+      可以夹带 <img src="外部地址"> 来追踪你。这里只允许图片来自本站、data:、blob:，外部图片一律不加载。
+      connect-src 不限制：模型接口地址由用户自己配置（OpenAI 兼容、本地 Ollama 等）。
+      对象、框架、表单提交、base 标签一律禁用。
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src 'self' blob:; connect-src *; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>流程图工坊</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
