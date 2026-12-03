@@ -247,3 +247,7 @@ pnpm test                              # 或设置 STUDIO_TEST_PYTHON 指向别�
 
 - `dom`：中英文界面（`setLocale`）、节点工具条里的自定义按钮（`nodeActions`）、连线条件的常用词预设、`connected` 事件、`data-mw-keep`（宿主界面的按钮按下时不清除画布选中）。
 - `core`：删除节点时合并相邻的重叠删除（修复"节点单独占一行又有连线时删不掉"），状态图支持中文等非 ASCII 的状态名。
+
+## 友情链接
+
+- [LINUX DO](https://linux.do)：新的理想型社区

@@ -253,3 +253,7 @@ What we changed in those packages:
 
 - `dom`: Chinese/English UI (`setLocale`), custom buttons in the node toolbar (`nodeActions`), a list of common edge conditions, a `connected` event, and `data-mw-keep` (buttons of the host UI no longer clear the canvas selection when pressed).
 - `core`: deleting a node now merges overlapping deletions (fixes "a node on its own line with an edge cannot be deleted"), and state diagrams accept Chinese and other non-ASCII state names.
+
+## Links
+
+- [LINUX DO](https://linux.do): a community for developers and tech enthusiasts
